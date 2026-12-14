@@ -217,7 +217,7 @@ function Donations.build(ctx: any, priceUpdaters: any)
 			local saleLine = if vipSaleActive()
 				then "\n<font color='#0f0'><b>40% OFF active right now!</b></font>"
 				else ""
-			return `✨ <b>Become a VIP</b>{saleLine}\n\n<font color='#0f0'>Unlock <b>VIP commands</b> &amp; <b>all animated accessories</b> globally!</font>`
+			return `✨ <b>Become a VIP</b>{saleLine}\n\n<font color='#0f0'><b>Unlocks globally:</b></font>\n💬 Chat commands on yourself <font transparency='0.5'>(headless, korblox, cape, fire, trails)</font>\n👑 All animated accessories\n✨ Custom particle effects\n😎 VIP title\n💃 Any emote`
 		end,
 		Hovering = vipButtonGlobal._hovering,
 	}
